@@ -175,6 +175,18 @@ const tutors = [
         grade :12,
         description : ""
     },
+    {
+        name : "Aileen",
+        subjects : ["IGCSE Extended Math","IGCSE Economics"],
+        grade :10,
+        description : ""
+    },
+    {
+        name : "Celyne",
+        subjects : ["IGCSE Business","IGCSE Sociology"],
+        grade :10,
+        description : ""
+    },
 
 
 ];
